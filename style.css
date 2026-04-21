@@ -1,0 +1,97 @@
+body {
+  overflow-x: hidden !important;
+  background: rgb(145, 98, 98);
+  background: linear-gradient(90deg, #e8e8e8 0%, #c0c0c0 50%, #e8e8e8 100%);
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: white;
+  text-align: center;
+}
+
+button {
+  width: 300px;
+  height: 150px;
+  border: 0;
+  border-radius: 10%;
+  font-size: 30px;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.flex {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.flex > h1 {
+  color: black;
+}
+
+@keyframes an {
+  0% {
+    left: 2000px;
+  }
+  25% {
+    left: 1500px;
+  }
+  50% {
+    left: 1000px;
+  }
+  75% {
+    left: 500px;
+  }
+  100% {
+    left: 0px;
+  }
+}
+
+@keyframes animationDance {
+  0% {
+    background: url("./Katya.jpg") no-repeat center center;
+    background-size: cover;
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    background: url("./Katya2.jpg") no-repeat center center;
+    background-size: cover;
+    opacity: 1;
+  }
+}
+
+.katya {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+  left: 2000px;
+  top: 100px;
+}
+
+.img {
+  height: 424px;
+  width: 348px;
+  position: relative;
+  bottom: 90px;
+  background: url(./Katya.jpg) no-repeat center center;
+  background-size: 348px 424px; /* уменьшение */
+  /* animation: animationDance 4s infinite; */
+}
+
+.katya > p {
+  width: 330px;
+  position: relative;
+  bottom: 98px;
+  font-size: 20px;
+  color: black;
+}
